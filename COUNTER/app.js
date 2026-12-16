@@ -10,7 +10,6 @@ increaseBtn.onclick = () => {
   count++;
   countLabel.textContent = count;
 };
-
 decreaseBtn.onclick = () => {
   count--;
   countLabel.textContent = count;
